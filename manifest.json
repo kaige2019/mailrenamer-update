@@ -1,0 +1,24 @@
+{
+  "app": "MailRenamer",
+  "version": "1.9.25",
+  "published": "2026-12-02",
+  "channel": "stable",
+  "notes": "【v1.9.25】发票列表分页 + 真正的内容预览\n\n1. 发票打印列表分页：每页 10 个文件，新增页码导航（首页/上一页/页码输入/下一页/末页），一键全选 / 全不选 / 反选。勾选状态与翻页解耦，翻页不会丢失已选项目。\n2. 合并打印先预览再打印：「合并并打印」「打印预览…」统一流程——先弹出真正的内容预览对话框，逐页查看合并后的 PDF（上一页/下一页 + 页码），确认后在预览里点「打印…」才调用 Windows 系统打印窗口（可选打印机 / 纸张 / 尺寸 / 份数）。取消预览或取消打印都不计入「已打印次数」，只有真正打印才累加留痕。\n\n验证：543 项单测 OK (skipped=1)，其中 v1.9.25 打印专项 9 项全过；端到端 selftest 6/6 通过。\n",
+  "page_url": "",
+  "min_supported": "",
+  "mandatory": false,
+  "files": [
+    {
+      "kind": "onefile",
+      "sha256": "aa4e2bde4cf6a8f8c5562de9d08136fcf7e717b25746d4fa3a450b18d4696699",
+      "size": 99038483,
+      "url": "https://github.com/kaige2019/mailrenamer-update/releases/download/v1.9.25/MailRenamer.exe"
+    },
+    {
+      "kind": "onedir",
+      "sha256": "5301391d00bd88d548bbf7dc41a1e5376b45ea3331180e96b5ef3d2b71fff0cf",
+      "size": 98320830,
+      "url": "https://github.com/kaige2019/mailrenamer-update/releases/download/v1.9.25/MailRenamer_1.9.25_win64.zip"
+    }
+  ]
+}
